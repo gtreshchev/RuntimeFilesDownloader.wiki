@@ -9,9 +9,11 @@ There're two ways to install the plugin:
 
 ## How to use
 If you need to save a file to storage, then you need to call **Download File To Storage** function.
+
 ![Download File To Storage node](https://github.com/gtreshchev/RuntimeFilesDownloader/raw/main/Resources/Documentation/downloadfiletostorage.jpg)
 
 If you do not need to save the file, but just get access to the downloaded content, then you need to call **Download File To Memory** function.
+
 ![Download File To Memory node](https://github.com/gtreshchev/RuntimeFilesDownloader/raw/main/Resources/Documentation/downloadfiletomemory.jpg)
 
 ## Example for downloading a file to storage
