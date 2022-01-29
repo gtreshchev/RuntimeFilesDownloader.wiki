@@ -16,5 +16,9 @@ If you do not need to save the file, but just get access to the downloaded conte
 
 ![Download File To Memory node](https://github.com/gtreshchev/RuntimeFilesDownloader/raw/main/Resources/Documentation/downloadfiletomemory.jpg)
 
+Optional: Enter a MIME type in Content Type to specify the type of file to download.
+
+[A list of the most common MIME types is listed here.](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types)
+
 ## Example for downloading a file to storage
 ![](https://github.com/gtreshchev/RuntimeFilesDownloader/raw/main/Resources/Documentation/fullexample.jpg)
