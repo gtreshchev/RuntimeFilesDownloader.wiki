@@ -20,7 +20,7 @@ Optional: Enter a MIME type in Content Type to specify the type of file to downl
 
 [A list of the most common MIME types is listed here.](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types)
 
-Please note that the maximum file size is about 2 GB (this is the maximum size of the TArray uint8 container type)
+Please note that when downloading a file into memory, the maximum size is about 2 GB (this is the maximum size of the TArray uint8 container type)
 
 ## Example for downloading a file to storage
 ![](https://github.com/gtreshchev/RuntimeFilesDownloader/raw/main/Resources/Documentation/fullexample.jpg)
