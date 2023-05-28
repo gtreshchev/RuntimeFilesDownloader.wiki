@@ -26,8 +26,5 @@ After the download has started, you can cancel it using the **CancelDownload** f
 
 ![Cancel Download node](https://github.com/gtreshchev/RuntimeFilesDownloader/raw/main/Resources/Documentation/canceldownload.jpg)
 
-## Example for downloading a file to storage
-![](https://github.com/gtreshchev/RuntimeFilesDownloader/raw/main/Resources/Documentation/fullexample.jpg)
-
 ## Live example
 [There is an example of a simple Android game that demonstrates the plugin's ability.](https://play.google.com/store/apps/details?id=hop.dash)
