@@ -2,8 +2,6 @@
 
 Runtime Files Downloader is an open-source plugin for downloading files over HTTP / HTTPS at runtime.
 
-**Note that the maximum supported download size is approximately 2 GB.**
-
 ## How to install
 There are two ways to install the plugin:
 1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/runtime-files-downloader).
