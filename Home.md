@@ -5,7 +5,7 @@ Runtime Files Downloader is an open-source plugin for downloading files over HTT
 ## How to install
 There are two ways to install the plugin:
 1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/runtime-files-downloader).
-2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeFilesDownloader/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeFilesDownloader"**.
+2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeFilesDownloader/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeFilesDownloader"**. Afterward, regenerate the project files and rebuild the project.
 
 ## How to use
 If you need to save a file to storage, then you need to call **DownloadFileToStorage** function.
