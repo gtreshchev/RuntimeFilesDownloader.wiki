@@ -24,5 +24,7 @@ After the download has started, you can cancel it using the **CancelDownload** f
 
 ![Cancel Download node](https://github.com/gtreshchev/RuntimeFilesDownloader/raw/main/Resources/Documentation/canceldownload.jpg)
 
+Please note that starting from UE 5.4, the Timeout parameter behaves in a way that cancels the request during the download itself if the overall time taken for downloading exceeds the Timeout, which is somewhat a bug in UE. Please either specify a large value (such as 3600 seconds, which is 1 hour) or specify it as zero to disable the Timeout completely.
+
 ## Live example
 [There is an example of a simple Android game that demonstrates the plugin's ability.](https://play.google.com/store/apps/details?id=hop.dash)
