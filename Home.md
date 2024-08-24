@@ -2,7 +2,6 @@
 
 Runtime Files Downloader is an open-source plugin for downloading files over HTTP / HTTPS at runtime.
 
-## How to install
 [Marketplace link](https://www.unrealengine.com/marketplace/product/runtime-files-downloader).
 
 ## How to use
